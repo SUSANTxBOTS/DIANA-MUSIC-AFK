@@ -67,7 +67,7 @@ GIT_TOKEN = getenv(
 
 # ------------------------------------------------------------------------
 # -------------------------------------------------------------------------
-SUPPORT_CHANNEL = getenv("SUPPORT_CHANNEL", "https://t.me/Thronex_Network")
+SUPPORT_CHANNEL = getenv("SUPPORT_CHANNEL", "https://t.me/ThronexCodex")
 SUPPORT_CHAT = getenv("SUPPORT_CHAT", "https://t.me/Thronex_Chats")
 # ------------------------------------------------------------------------------
 # -------------------------------------------------------------------------------
